@@ -1,0 +1,20 @@
+body {
+        font-family: "Cairo", sans-serif;
+      }
+      .toggle-checkbox:checked {
+        right: 0;
+        border-color: #d92d20;
+      }
+      .toggle-checkbox:checked + .toggle-label {
+        background-color: #d92d20;
+      }
+      .active-plan {
+        border-color: #d92d20;
+        box-shadow: 0 10px 15px -3px rgba(217, 45, 32, 0.1),
+          0 4px 6px -2px rgba(217, 45, 32, 0.05);
+      }
+      .w {
+        background-color: whitesmoke;
+
+        border-radius: 8px;
+      }
